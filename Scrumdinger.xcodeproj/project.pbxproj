@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		28B0F5162F2A1184007063E1 /* ThemeKit in Frameworks */ = {isa = PBXBuildFile; productRef = 28B0F5152F2A1184007063E1 /* ThemeKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		284D9E9E2F29DA9C003818D3 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +56,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				28B0F5162F2A1184007063E1 /* ThemeKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +117,7 @@
 			);
 			name = Scrumdinger;
 			packageProductDependencies = (
+				28B0F5152F2A1184007063E1 /* ThemeKit */,
 			);
 			productName = Scrumdinger;
 			productReference = 284D9E902F29DA9A003818D3 /* Scrumdinger.app */;
@@ -195,6 +201,9 @@
 			);
 			mainGroup = 284D9E872F29DA9A003818D3;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				28B0F5142F2A1184007063E1 /* XCLocalSwiftPackageReference "ThemeKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 284D9E912F29DA9A003818D3 /* Products */;
 			projectDirPath = "";
@@ -558,6 +567,20 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		28B0F5142F2A1184007063E1 /* XCLocalSwiftPackageReference "ThemeKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ThemeKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		28B0F5152F2A1184007063E1 /* ThemeKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ThemeKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 284D9E882F29DA9A003818D3 /* Project object */;
 }
